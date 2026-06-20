@@ -1,0 +1,6 @@
+{
+  "name": "Resume Scorer",
+  "description": "Analyze and score multiple resume PDFs against any job description using GenAI, extracting key skills, strengths, matches, and structured comparisons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
